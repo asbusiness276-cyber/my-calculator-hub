@@ -2300,4 +2300,236 @@ export const customArticles: Record<string, CustomArticleData> = {
       { "question": "Is more protein always better?", "answer": "No — above the range the extra benefit for muscle is small and total diet still matters." }
     ]
   },
+  "sleep-cycle-calculator-guide": {
+    "slug": "sleep-cycle-calculator-guide",
+    "leadParagraph": "Sleep runs in cycles of about 90 minutes, moving through light sleep, deep sleep and REM sleep. Waking at the end of a cycle usually feels easier than being woken in the middle of one, so the useful calculation works backwards: pick your wake time, subtract whole 90-minute cycles, and allow about 15 minutes to fall asleep. Adults typically need 5 to 6 cycles a night, which is 7.5 to 9 hours of sleep.",
+    "keyTakeaways": [
+      "One sleep cycle lasts about 90 minutes, so whole-cycle sleep totals are 6, 7.5 or 9 hours.",
+      "Bedtime (asleep) = wake time - (cycles x 90 minutes); get into bed about 15 minutes earlier to allow for falling asleep.",
+      "For a 06:30 wake time, 5 cycles means asleep by 23:00 and in bed by 22:45.",
+      "90 minutes is an average: real cycles run about 70 to 120 minutes, so treat the result as a target, not an exact alarm."
+    ],
+    "sections": [
+      {
+        "id": "sleep-cycle-formula",
+        "heading": "1. The 90-Minute Sleep Cycle Formula",
+        "badge": "Core Formula",
+        "paragraphs": [
+          "A full night of sleep is made of repeated cycles, each lasting about 90 minutes. The first cycles of the night carry the most deep sleep, while later cycles carry more REM sleep, which is why cutting the night short by one cycle costs more than 90 minutes of rest. Counting in whole cycles instead of aiming for a round number of hours is the whole point of the calculation: 8 hours is 5 and a third cycles, so an 8-hour target can still mean waking mid-cycle."
+        ],
+        "formulaBox": {
+          "title": "Sleep Cycle Formulas",
+          "formula": "Sleep time = cycles x 90 minutes  |  Bedtime (asleep) = wake time - sleep time  |  In-bed time = bedtime - about 15 minutes to fall asleep",
+          "variables": [
+            { "symbol": "Cycles", "meaning": "Whole 90-minute sleep cycles; adults usually need 5 to 6" },
+            { "symbol": "Sleep time", "meaning": "Total sleep in minutes: 4 cycles = 360, 5 cycles = 450, 6 cycles = 540" },
+            { "symbol": "15 minutes", "meaning": "Typical time to fall asleep; add it to the bedtime to get the in-bed time" }
+          ]
+        }
+      },
+      {
+        "id": "sleep-cycle-worked-example",
+        "heading": "2. Worked Example: Waking at 06:30",
+        "badge": "Worked Example",
+        "paragraphs": [
+          "Take a wake time of 06:30 and a target of 5 cycles, the middle of the adult range. This is an example to show the calculation, and individual sleep needs vary."
+        ],
+        "workedExample": {
+          "scenarioTitle": "Wake at 06:30, 5 Sleep Cycles",
+          "scenarioText": "Wake time 06:30 | 5 cycles | About 15 minutes to fall asleep | Figures are planning targets, not medical advice.",
+          "steps": [
+            { "stepTitle": "Step 1: Sleep time", "math": "5 x 90 = 450 minutes, which is 7.5 hours", "explanation": "Five whole cycles give 7.5 hours of sleep." },
+            { "stepTitle": "Step 2: Bedtime (asleep)", "math": "06:30 - 7 hours 30 minutes = 23:00", "explanation": "To be asleep for 7.5 hours before a 06:30 alarm, sleep must start at 23:00." },
+            { "stepTitle": "Step 3: In-bed time", "math": "23:00 - 15 minutes = 22:45", "explanation": "Allowing about 15 minutes to fall asleep means getting into bed by 22:45." }
+          ],
+          "finalResult": "Wake 06:30 with 5 cycles: asleep by 23:00, in bed by 22:45, for 7.5 hours of sleep."
+        },
+        "table": {
+          "title": "Bedtimes for a 06:30 Wake Time",
+          "headers": ["Cycles", "Sleep", "Asleep By", "In Bed By"],
+          "rows": [
+            ["4 cycles", "6 hours", "00:30", "00:15"],
+            ["5 cycles", "7.5 hours", "23:00", "22:45"],
+            ["6 cycles", "9 hours", "21:30", "21:15"]
+          ]
+        }
+      },
+      {
+        "id": "sleep-cycle-pitfalls",
+        "heading": "3. Mistakes to Avoid When Planning Bedtime",
+        "badge": "Practical Guide",
+        "paragraphs": [
+          "The most common mistake is counting the 90 minutes from the moment you get into bed instead of from the moment you fall asleep, which silently shortens the night by the time it takes to drift off. Aiming for exactly 8 hours is another: 8 hours is 5 and a third cycles, so it can still end mid-cycle. And 90 minutes is an average, not a personal constant — real cycles run about 70 to 120 minutes, so a calculated bedtime is a target to try for a week, not an exact alarm setting.",
+          "Short sleep over many nights builds a sleep debt that one long night does not repay, and persistent trouble falling or staying asleep, loud snoring or daytime sleepiness are worth discussing with a clinician rather than solving with a later alarm."
+        ],
+        "callout": { "type": "warning", "title": "These are planning targets, not medical advice", "text": "Sleep needs vary by age, health and other factors. Persistent sleep problems, snoring or daytime sleepiness need professional advice." },
+        "pitfalls": [
+          { "mistake": "Counting cycles from getting into bed", "fix": "Subtract the cycles from the wake time to get the asleep time, then add about 15 minutes to get the in-bed time." },
+          { "mistake": "Aiming for exactly 8 hours", "fix": "Aim for whole cycles instead: 7.5 or 9 hours, not 8, so waking lands at a cycle boundary." },
+          { "mistake": "Treating 90 minutes as exact for everyone", "fix": "Treat it as an average; try the calculated bedtime for a week and shift it by 15 minutes if waking still feels groggy." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "What time should I go to bed if I wake up at 06:30?", "answer": "For 5 cycles (7.5 hours), be asleep by 23:00 and in bed by about 22:45." },
+      { "question": "How many sleep cycles do I need per night?", "answer": "Adults typically need 5 to 6 cycles, which is 7.5 to 9 hours of sleep." },
+      { "question": "Is a 90-minute sleep cycle exact?", "answer": "No — it is an average. Real cycles run about 70 to 120 minutes, so the bedtime is a target to try, not an exact setting." }
+    ]
+  },
+  "heart-rate-training-zones": {
+    "slug": "heart-rate-training-zones",
+    "leadParagraph": "Heart rate training zones split exercise intensity into 5 bands, each a percentage of your maximum heart rate. Zone 2 builds aerobic endurance, zone 4 builds threshold power, and zone 5 is maximal effort. The starting point is maximum heart rate, usually estimated as 220 minus age, with the Tanaka formula (208 minus 0.7 times age) as a common alternative. These are estimates for planning, not medical advice, and individual maximum heart rates vary.",
+    "keyTakeaways": [
+      "Maximum heart rate is estimated as 220 - age; for a 40-year-old that is 180 bpm, and the Tanaka formula gives the same 180 bpm.",
+      "Zone 1 is 50-60% of maximum, zone 2 is 60-70%, zone 3 is 70-80%, zone 4 is 80-90% and zone 5 is 90-100%.",
+      "For a 40-year-old, zone 2 is 108-126 bpm by percentage of maximum heart rate.",
+      "The Karvonen method, which uses heart rate reserve, gives a higher zone 2 (132-144 bpm with a resting rate of 60) because it accounts for resting heart rate."
+    ],
+    "sections": [
+      {
+        "id": "heart-rate-zones-formula",
+        "heading": "1. How to Calculate Maximum Heart Rate and the 5 Zones",
+        "badge": "Core Formula",
+        "paragraphs": [
+          "Training zones are percentages of maximum heart rate, so the calculation starts there. The classic estimate is 220 minus age, and the Tanaka formula (208 minus 0.7 times age) usually lands within a few beats of it. Both are population estimates: an individual's true maximum can differ by about 10 to 12 beats per minute, so the zones are a starting guide to be checked against how hard the effort feels."
+        ],
+        "formulaBox": {
+          "title": "Heart Rate Zone Formulas",
+          "formula": "Maximum HR = 220 - age  |  Tanaka maximum HR = 208 - 0.7 x age  |  Zone range = maximum HR x lower % to maximum HR x upper %",
+          "variables": [
+            { "symbol": "Maximum HR", "meaning": "Highest heart rate in beats per minute (bpm), estimated from age" },
+            { "symbol": "Zone %", "meaning": "Zone 1: 50-60%, zone 2: 60-70%, zone 3: 70-80%, zone 4: 80-90%, zone 5: 90-100%" },
+            { "symbol": "Karvonen", "meaning": "Alternative using heart rate reserve: target = resting HR + % x (maximum HR - resting HR)" }
+          ]
+        }
+      },
+      {
+        "id": "heart-rate-zones-worked-example",
+        "heading": "2. Worked Example: 40-Year-Old, Maximum 180 bpm",
+        "badge": "Worked Example",
+        "paragraphs": [
+          "Take a 40-year-old with a resting heart rate of 60 bpm. Both maximum heart rate formulas agree for this age, which makes the arithmetic easy to check. This is an example to show the calculation, not a training prescription."
+        ],
+        "workedExample": {
+          "scenarioTitle": "Age 40, Resting Heart Rate 60 bpm",
+          "scenarioText": "Age 40 | Resting HR 60 bpm | Figures are estimates for planning, not medical advice.",
+          "steps": [
+            { "stepTitle": "Step 1: Maximum heart rate", "math": "220 - 40 = 180 bpm; Tanaka check: 208 - 0.7 x 40 = 208 - 28 = 180 bpm", "explanation": "Both formulas give a maximum of 180 bpm for a 40-year-old." },
+            { "stepTitle": "Step 2: Zone 2 range", "math": "180 x 0.60 = 108 bpm to 180 x 0.70 = 126 bpm", "explanation": "Zone 2, the aerobic base zone, is 108 to 126 bpm by percentage of maximum." },
+            { "stepTitle": "Step 3: Zone 4 range", "math": "180 x 0.80 = 144 bpm to 180 x 0.90 = 162 bpm", "explanation": "Zone 4, the threshold zone, is 144 to 162 bpm." },
+            { "stepTitle": "Step 4: Karvonen check for zone 2", "math": "Heart rate reserve = 180 - 60 = 120; 60 + 0.60 x 120 = 132 bpm to 60 + 0.70 x 120 = 144 bpm", "explanation": "Karvonen gives a higher zone 2, 132 to 144 bpm, because it accounts for the resting rate of 60 bpm." }
+          ],
+          "finalResult": "Age 40, maximum 180 bpm: zone 2 is 108-126 bpm by percentage of maximum (132-144 bpm by Karvonen), and zone 5 tops out at 162-180 bpm."
+        },
+        "table": {
+          "title": "The 5 Training Zones for a 40-Year-Old (Maximum 180 bpm)",
+          "headers": ["Zone", "Range", "Heart Rate", "Purpose"],
+          "rows": [
+            ["Zone 1", "50-60%", "90-108 bpm", "Recovery, warm-up"],
+            ["Zone 2", "60-70%", "108-126 bpm", "Aerobic base, endurance"],
+            ["Zone 3", "70-80%", "126-144 bpm", "Tempo, aerobic power"],
+            ["Zone 4", "80-90%", "144-162 bpm", "Threshold, race pace"],
+            ["Zone 5", "90-100%", "162-180 bpm", "Maximum effort, intervals"]
+          ]
+        }
+      },
+      {
+        "id": "heart-rate-zones-pitfalls",
+        "heading": "3. Mistakes to Avoid When Training by Heart Rate",
+        "badge": "Practical Guide",
+        "paragraphs": [
+          "The most common mistake is treating 220 minus age as an exact personal maximum: it is a population average, and an individual maximum can differ by about 10 to 12 beats per minute, which shifts every zone. The second is living in the grey zone — always training in zone 3, never easy enough to build base and never hard enough to build top end. Wrist optical sensors also lag during short intervals, so a 30-second effort can be over before the reading catches up.",
+          "Heart conditions, beta-blockers and other medications change heart rate response, so anyone with a heart condition or on heart medication should get personal guidance before training to a heart rate target. Chest pain, unusual breathlessness or faintness during exercise needs prompt medical attention."
+        ],
+        "callout": { "type": "warning", "title": "These are guidelines, not medical advice", "text": "Maximum heart rate estimates vary between people, and heart conditions or medication change heart rate response. Get personal advice before training to a heart rate target if any of those apply." },
+        "pitfalls": [
+          { "mistake": "Treating 220 - age as an exact personal maximum", "fix": "Treat it as an estimate; check zones against perceived effort and adjust if a zone feels clearly wrong." },
+          { "mistake": "Always training in zone 3", "fix": "Polarise the work: most sessions easy in zone 2, hard sessions genuinely hard in zones 4-5." },
+          { "mistake": "Trusting wrist heart rate during short intervals", "fix": "Use a chest strap for intervals, or judge short efforts by pace and feel instead." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "How do I calculate my heart rate zones?", "answer": "Estimate maximum heart rate as 220 minus age, then multiply by each zone's percentage. For a 40-year-old, maximum is 180 bpm, so zone 2 is 108-126 bpm." },
+      { "question": "What is zone 2 heart rate for a 40-year-old?", "answer": "108-126 bpm by percentage of maximum heart rate, or 132-144 bpm by the Karvonen method with a resting rate of 60 bpm." },
+      { "question": "Is 220 minus age accurate?", "answer": "It is a population estimate; an individual's true maximum can differ by about 10 to 12 bpm, so treat the zones as a starting guide." }
+    ]
+  },
+  "body-fat-percentage-guide": {
+    "slug": "body-fat-percentage-guide",
+    "leadParagraph": "Body fat percentage is the share of your total weight that is fat: fat mass divided by total weight, times 100. It says more about body composition than weight alone, because two people at the same weight can carry very different amounts of fat and muscle. The most accessible calculation is the US Navy tape-measure method, which uses neck, waist and height measurements. Its formula is calibrated for inches, so convert centimetres to inches first. Results are estimates for planning, not medical advice.",
+    "keyTakeaways": [
+      "Body fat % = fat mass / total weight x 100.",
+      "The US Navy method for men is 495 / (1.0324 - 0.19077 x log10(waist - neck) + 0.15456 x log10(height)) - 450, with all measurements in inches.",
+      "For a man 71 in tall with a 36 in waist and 16 in neck, the formula gives 12.5% body fat.",
+      "The Navy method is usually within about 3 to 4 percentage points of a DEXA scan; tape placement and the unit conversion are where most errors creep in."
+    ],
+    "sections": [
+      {
+        "id": "body-fat-formula",
+        "heading": "1. The US Navy Body Fat Formula",
+        "badge": "Core Formula",
+        "paragraphs": [
+          "The US Navy method estimates body fat from tape measurements instead of weighing under water or scanning. For men it uses height, neck and waist; the women's version adds a hip measurement. The formula is logarithmic, so a small change in waist moves the result more than the same change in neck. Crucially, the constants are calibrated for inches: feeding centimetres into the same formula gives a wrong answer, so divide centimetres by 2.54 first."
+        ],
+        "formulaBox": {
+          "title": "US Navy Body Fat Formula (Men)",
+          "formula": "%BF = 495 / (1.0324 - 0.19077 x log10(waist - neck) + 0.15456 x log10(height)) - 450",
+          "variables": [
+            { "symbol": "%BF", "meaning": "Body fat percentage" },
+            { "symbol": "Waist, neck, height", "meaning": "All in inches; divide centimetres by 2.54 to convert" },
+            { "symbol": "log10", "meaning": "Base-10 logarithm of the measurement" }
+          ]
+        }
+      },
+      {
+        "id": "body-fat-worked-example",
+        "heading": "2. Worked Example: Man, 71 in Tall, 36 in Waist, 16 in Neck",
+        "badge": "Worked Example",
+        "paragraphs": [
+          "Take a man 71 in tall (about 180 cm) with a 36 in waist (about 91 cm) and a 16 in neck (about 41 cm). This is an example to show the calculation, and the result is an estimate, not a diagnosis."
+        ],
+        "workedExample": {
+          "scenarioTitle": "Man, Height 71 in, Waist 36 in, Neck 16 in",
+          "scenarioText": "Height 71 in | Waist 36 in | Neck 16 in | All measurements in inches; figures are estimates, not medical advice.",
+          "steps": [
+            { "stepTitle": "Step 1: Waist minus neck", "math": "36 - 16 = 20 in; log10(20) = 1.301; 0.19077 x 1.301 = 0.248", "explanation": "The waist-neck difference is the main fat signal in the formula." },
+            { "stepTitle": "Step 2: Height term", "math": "log10(71) = 1.851; 0.15456 x 1.851 = 0.286", "explanation": "The height term adjusts for body size." },
+            { "stepTitle": "Step 3: Denominator and result", "math": "1.0324 - 0.248 + 0.286 = 1.070; 495 / 1.070 = 462.5; 462.5 - 450 = 12.5%", "explanation": "Body fat is about 12.5% for this man." },
+            { "stepTitle": "Step 4: Fat mass at 85 kg", "math": "85 x 0.125 = 10.6 kg of fat; 85 - 10.6 = 74.4 kg of lean mass", "explanation": "At 85 kg and 12.5%, fat mass is 10.6 kg and lean mass is 74.4 kg." }
+          ],
+          "finalResult": "Body fat about 12.5%: at 85 kg that is 10.6 kg of fat and 74.4 kg of lean mass."
+        },
+        "table": {
+          "title": "How the Same Man's Result Changes with Waist Size",
+          "headers": ["Waist", "Neck", "Height", "Body Fat"],
+          "rows": [
+            ["32 in", "15 in", "71 in", "About 6.7%"],
+            ["36 in", "16 in", "71 in", "About 12.5%"],
+            ["40 in", "16 in", "71 in", "About 19.1%"]
+          ]
+        }
+      },
+      {
+        "id": "body-fat-pitfalls",
+        "heading": "3. Mistakes to Avoid, and What Healthy Ranges Look Like",
+        "badge": "Practical Guide",
+        "paragraphs": [
+          "Measure the waist at the navel with the tape level and snug but not compressing the skin, breathing out naturally and not sucking in; measuring at the narrowest point or pulling the tape tight understates the result. Feeding centimetres into the inches-calibrated formula is the other classic error, and it overstates body fat by several points. As a rough guide, common healthy-range categories (American Council on Exercise) put men at athletes 6-13%, fitness 14-17%, average 18-24% and obese 25% and above, and women at athletes 14-20%, fitness 21-24%, average 25-31% and obese 32% and above.",
+          "No tape or scale method is exact: the Navy method is usually within about 3 to 4 percentage points of a DEXA scan, and bioelectrical impedance scales swing with hydration. Use one method consistently and watch the trend rather than chasing a single number."
+        ],
+        "callout": { "type": "warning", "title": "These are estimates, not medical advice", "text": "Body fat figures are planning estimates. Very low body fat, rapid changes or health conditions need professional advice." },
+        "pitfalls": [
+          { "mistake": "Measuring the waist at the wrong place or pulling the tape tight", "fix": "Measure at the navel, tape level and snug, breathing out naturally." },
+          { "mistake": "Feeding centimetres into the inches-calibrated formula", "fix": "Divide centimetres by 2.54 first; the worked example uses inches throughout." },
+          { "mistake": "Treating one reading as exact", "fix": "Expect about 3 to 4 points of error versus DEXA; repeat with the same method and follow the trend." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "How do I calculate my body fat percentage?", "answer": "The Navy tape method uses neck, waist and height in inches. For the man in this guide (71 in, 36 in waist, 16 in neck), it gives about 12.5%." },
+      { "question": "What is a healthy body fat percentage for men?", "answer": "Common ACE categories are athletes 6-13%, fitness 14-17%, average 18-24% and obese 25% and above." },
+      { "question": "How accurate is the Navy body fat formula?", "answer": "Usually within about 3 to 4 percentage points of a DEXA scan, provided measurements are in inches and the tape is placed correctly." }
+    ]
+  },
 };

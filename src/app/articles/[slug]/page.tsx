@@ -88,6 +88,9 @@ export default async function ArticlePage({ params }: Props) {
     "how-to-calculate-calorie-deficit": ["calorie-deficit-calculator", "tdee-calculator", "bmr-calculator"],
     "daily-water-intake-guide": ["water-intake-calculator", "bmi-calculator", "calorie-calculator"],
     "protein-intake-guide": ["protein-intake-calculator", "calorie-deficit-calculator", "bmi-calculator"],
+    "sleep-cycle-calculator-guide": ["sleep-cycle-calculator", "bmr-calculator", "tdee-calculator"],
+    "heart-rate-training-zones": ["heart-rate-zone-calculator", "calorie-deficit-calculator", "bmi-calculator"],
+    "body-fat-percentage-guide": ["body-fat-calculator", "bmi-calculator", "calorie-deficit-calculator"],
   };
   const terms = article.title.toLowerCase().split(/\s+/).filter((t) => t.length > 3);
   let relatedCalculators = relatedOverrides[slug]
